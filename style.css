@@ -107,6 +107,29 @@ section { padding: 48px 0; }
 
 /* ===== FOR-3 : Stands (Zahoua) ===== */
 
+.stands {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.stand {
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.stand h3 {
+  margin: 0 0 8px;
+  color: var(--couleur-principale);
+}
+
+.stand p {
+  margin: 0;
+  color: var(--gris);
+}
+
 /* ===== FOR-4 : Contact (Zahoua) ===== */
 
 /* ===== FOR-4 : Contact (Zahoua) ===== */
