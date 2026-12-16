@@ -78,5 +78,31 @@ section { padding: 48px 0; }
 }
 /* ===== FOR-5 : Téléphone (Sarah) ===== */
 @media (max-width: 600px) {
+  /* Éviter le défilement horizontal */
+  body { overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; height: auto; }
+  table { display: block; max-width: 100%; overflow-x: auto; }
+
+  /* Textes et espacements */
+  h1 { font-size: 1.8rem; }
+  h2 { font-size: 1.4rem; }
+  main { padding: 0 16px; }
+  section { padding: 32px 0; }
+
+  /* En-tête et menu */
+  header#entete { padding: 24px 16px; text-align: center; }
+  header#entete nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  header#entete nav a { padding: 10px 12px; }
+
+  /* Formulaire */
+  form input, form textarea, form select { width: 100%; font-size: 16px; }
+  form button, button[type="submit"] { width: 100%; padding: 14px; }
+
+  /* Grilles et cartes en une colonne */
+  [class*="grid"], [class*="cartes"], [class*="stands"] { grid-template-columns: 1fr !important; }
+
+  /* Pied de page */
+  #pied .pied-contenu { grid-template-columns: 1fr; }
+}
   /* À compléter */
 }
