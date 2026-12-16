@@ -1,0 +1,46 @@
+/* ===== Styles communs – Forum 2026 ===== */
+
+:root {
+  --couleur-principale: #1E3A5F;
+  --couleur-accent: #E07A2E;
+  --fond: #F7F8FA;
+  --texte: #1F2937;
+  --gris: #6B7280;
+  --blanc: #FFFFFF;
+  --rayon: 12px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+h1, h2 { color: var(--couleur-principale); }
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section { padding: 48px 0; }
+
+/* ===== FOR-1 : En-tête (Malika) ===== */
+
+/* ===== FOR-2 : Programme (Malika) ===== */
+
+/* ===== FOR-3 : Stands (Zahoua) ===== */
+
+/* ===== FOR-4 : Contact (Zahoua) ===== */
+
+/* ===== FOR-6 : Pied de page (Sarah) ===== */
+
+/* ===== FOR-5 : Téléphone (Sarah) ===== */
+@media (max-width: 600px) {
+  /* À compléter */
+}
