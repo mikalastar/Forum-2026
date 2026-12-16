@@ -39,7 +39,43 @@ section { padding: 48px 0; }
 /* ===== FOR-4 : Contact (Zahoua) ===== */
 
 /* ===== FOR-6 : Pied de page (Sarah) ===== */
+#pied {
+  background: var(--couleur-principale);
+  color: #D5DBEA;
+  padding: 36px 20px 20px;
+  margin-top: 40px;
+}
 
+#pied .pied-contenu {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+#pied h3 {
+  color: var(--blanc);
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+#pied p { margin: 0 0 4px; font-size: 0.92rem; }
+#pied ul { list-style: none; margin: 0; padding: 0; }
+#pied li { margin-bottom: 4px; }
+
+#pied a { color: #F4B26E; text-decoration: none; }
+#pied a:hover,
+#pied a:focus { text-decoration: underline; }
+
+#pied .pied-copyright {
+  max-width: 1100px;
+  margin: 24px auto 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: center;
+  font-size: 0.8rem;
+}
 /* ===== FOR-5 : Téléphone (Sarah) ===== */
 @media (max-width: 600px) {
   /* À compléter */
