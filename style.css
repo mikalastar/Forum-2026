@@ -38,6 +38,43 @@ section { padding: 48px 0; }
 
 /* ===== FOR-4 : Contact (Zahoua) ===== */
 
+/* ===== FOR-4 : Contact (Zahoua) ===== */
+
+
+#formulaire-contact {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#formulaire-contact input,
+#formulaire-contact textarea {
+  padding: 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+#formulaire-contact button {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.erreur {
+  color: #B91C1C;
+  margin: 0;
+  min-height: 1em;
+}
+
+.confirmation {
+  color: #15803D;
+  font-weight: bold;
+  margin: 0;
+}
+
+
 /* ===== FOR-6 : Pied de page (Sarah) ===== */
 
 /* ===== FOR-5 : Téléphone (Sarah) ===== */
