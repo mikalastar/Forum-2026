@@ -41,68 +41,26 @@ section { padding: 48px 0; }
 /* ===== FOR-6 : Pied de page (Sarah) ===== */
 #pied {
   background: var(--couleur-principale);
-  color: #D5DBEA;
-  padding: 36px 20px 20px;
-  margin-top: 40px;
-}
-
-#pied .pied-contenu {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
-}
-
-#pied h3 {
   color: var(--blanc);
-  margin: 0 0 8px;
-  font-size: 1rem;
-}
-
-#pied p { margin: 0 0 4px; font-size: 0.92rem; }
-#pied ul { list-style: none; margin: 0; padding: 0; }
-#pied li { margin-bottom: 4px; }
-
-#pied a { color: #F4B26E; text-decoration: none; }
-#pied a:hover,
-#pied a:focus { text-decoration: underline; }
-
-#pied .pied-copyright {
-  max-width: 1100px;
-  margin: 24px auto 0;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
   text-align: center;
-  font-size: 0.8rem;
+  padding: 32px 20px;
 }
+#pied p { margin: 6px 0; }
+#pied a { color: var(--blanc); }
+#pied a:hover { color: var(--couleur-accent); }
+.copyright { font-size: 14px; opacity: 0.8; }
+
 /* ===== FOR-5 : Téléphone (Sarah) ===== */
-@media (max-width: 600px) {
-  /* Éviter le défilement horizontal */
-  body { overflow-x: hidden; }
-  img, video, iframe { max-width: 100%; height: auto; }
-  table { display: block; max-width: 100%; overflow-x: auto; }
-
-  /* Textes et espacements */
-  h1 { font-size: 1.8rem; }
-  h2 { font-size: 1.4rem; }
-  main { padding: 0 16px; }
-  section { padding: 32px 0; }
-
-  /* En-tête et menu */
-  header#entete { padding: 24px 16px; text-align: center; }
-  header#entete nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-  header#entete nav a { padding: 10px 12px; }
-
-  /* Formulaire */
-  form input, form textarea, form select { width: 100%; font-size: 16px; }
-  form button, button[type="submit"] { width: 100%; padding: 14px; }
-
-  /* Grilles et cartes en une colonne */
-  [class*="grid"], [class*="cartes"], [class*="stands"] { grid-template-columns: 1fr !important; }
-
-  /* Pied de page */
-  #pied .pied-contenu { grid-template-columns: 1fr; }
+@media (max-width: 900px) {
+  .stands { grid-template-columns: repeat(2, 1fr); }
 }
-  /* À compléter */
+@media (max-width: 600px) {
+  #entete nav a { margin: 0 16px 0 0; }
+  .entete-titre { padding: 32px 0 24px; }
+  .entete-titre h1 { font-size: 30px; }
+  .entete-infos { font-size: 16px; }
+  .stands { grid-template-columns: 1fr; }
+  .programme th, .programme td { padding: 10px 8px; font-size: 14px; }
+  .programme th:last-child, .programme td:last-child { display: none; }
+  #formulaire-contact button { width: 100%; }
 }
