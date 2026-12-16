@@ -31,12 +31,120 @@ main {
 section { padding: 48px 0; }
 
 /* ===== FOR-1 : En-tête (Malika) ===== */
+#entete {
+  background: var(--couleur-principale);
+  color: var(--blanc);
+  padding: 20px;
+}
+.entete-haut {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo {
+  color: var(--blanc);
+  font-weight: bold;
+  font-size: 22px;
+  text-decoration: none;
+}
+#entete nav a {
+  color: var(--blanc);
+  text-decoration: none;
+  margin-left: 20px;
+}
+#entete nav a:hover { color: var(--couleur-accent); }
+.entete-titre {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 0 40px;
+}
+.entete-titre h1 {
+  color: var(--blanc);
+  font-size: 42px;
+  margin: 0 0 10px;
+}
+.entete-infos { font-size: 18px; margin: 0 0 24px; }
+.bouton {
+  display: inline-block;
+  background: var(--couleur-accent);
+  color: var(--blanc);
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--rayon);
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
 
 /* ===== FOR-2 : Programme (Malika) ===== */
+.programme {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+.programme th {
+  background: var(--couleur-principale);
+  color: var(--blanc);
+  text-align: left;
+  padding: 14px;
+}
+.programme td {
+  padding: 14px;
+  border-bottom: 1px solid #E5E7EB;
+}
+.programme td:first-child {
+  font-weight: bold;
+  color: var(--couleur-accent);
+  white-space: nowrap;
+}
 
 /* ===== FOR-3 : Stands (Zahoua) ===== */
 
 /* ===== FOR-4 : Contact (Zahoua) ===== */
+
+/* ===== FOR-4 : Contact (Zahoua) ===== */
+
+
+#formulaire-contact {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#formulaire-contact input,
+#formulaire-contact textarea {
+  padding: 12px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+#formulaire-contact button {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.erreur {
+  color: #B91C1C;
+  margin: 0;
+  min-height: 1em;
+}
+
+.confirmation {
+  color: #15803D;
+  font-weight: bold;
+  margin: 0;
+}
+
 
 /* ===== FOR-6 : Pied de page (Sarah) ===== */
 #pied {

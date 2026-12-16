@@ -8,21 +8,41 @@
 </head>
 <body>
 
-  <!-- FOR-1 : En-tête et menu (Malika) -->
+    <!-- FOR-1 : En-tête et menu (Malika) -->
   <header id="entete">
-    <h1>Forum 2026</h1>
-    <nav>
-      <a href="#programme">Programme</a>
-      <a href="#stands">Stands</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="entete-haut">
+      <a href="#" class="logo">Forum 2026</a>
+      <nav>
+        <a href="#programme">Programme</a>
+        <a href="#stands">Stands</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="entete-titre">
+      <h1>Forum des associations 2026</h1>
+      <p class="entete-infos">Mercredi 23 décembre 2026 · 10 h – 18 h · Salle des fêtes, Paris 15e</p>
+      <a href="#programme" class="bouton">Voir le programme</a>
+    </div>
   </header>
 
+
   <main>
-    <!-- FOR-2 : Programme du forum (Malika) -->
+        <!-- FOR-2 : Programme du forum (Malika) -->
     <section id="programme">
       <h2>Programme</h2>
-      <!-- À compléter -->
+      <table class="programme">
+        <thead>
+          <tr><th>Heure</th><th>Activité</th><th>Lieu</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>10 h 00</td><td>Ouverture du forum et accueil des visiteurs</td><td>Hall d'entrée</td></tr>
+          <tr><td>11 h 00</td><td>Présentation des associations</td><td>Grande salle</td></tr>
+          <tr><td>12 h 30</td><td>Pause déjeuner et stands culinaires</td><td>Espace restauration</td></tr>
+          <tr><td>14 h 00</td><td>Ateliers et démonstrations</td><td>Salles 1 à 3</td></tr>
+          <tr><td>16 h 00</td><td>Table ronde : s'engager dans une association</td><td>Grande salle</td></tr>
+          <tr><td>17 h 30</td><td>Clôture et remerciements</td><td>Grande salle</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <!-- FOR-3 : Liste des stands (Zahoua) -->
@@ -31,10 +51,28 @@
       <!-- À compléter -->
     </section>
 
-    <!-- FOR-4 : Formulaire de contact (Zahoua) -->
+   <!-- FOR-4 : Formulaire de contact (Zahoua) -->
     <section id="contact">
       <h2>Contact</h2>
-      <!-- À compléter -->
+
+      <form id="formulaire-contact" novalidate>
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+
+        <p id="erreur" class="erreur" role="alert"></p>
+
+        <button type="submit" class="bouton">Envoyer</button>
+
+        <p id="confirmation" class="confirmation" role="status"></p>
+
+      </form>
     </section>
   </main>
 
