@@ -31,6 +31,55 @@ main {
 section { padding: 48px 0; }
 
 /* ===== FOR-1 : En-tête (Malika) ===== */
+#entete {
+  background: var(--couleur-principale);
+  color: var(--blanc);
+  padding: 20px;
+}
+.entete-haut {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo {
+  color: var(--blanc);
+  font-weight: bold;
+  font-size: 22px;
+  text-decoration: none;
+}
+#entete nav a {
+  color: var(--blanc);
+  text-decoration: none;
+  margin-left: 20px;
+}
+#entete nav a:hover { color: var(--couleur-accent); }
+.entete-titre {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 0 40px;
+}
+.entete-titre h1 {
+  color: var(--blanc);
+  font-size: 42px;
+  margin: 0 0 10px;
+}
+.entete-infos { font-size: 18px; margin: 0 0 24px; }
+.bouton {
+  display: inline-block;
+  background: var(--couleur-accent);
+  color: var(--blanc);
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--rayon);
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
 
 /* ===== FOR-2 : Programme (Malika) ===== */
 
