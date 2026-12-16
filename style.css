@@ -82,6 +82,28 @@ section { padding: 48px 0; }
 }
 
 /* ===== FOR-2 : Programme (Malika) ===== */
+.programme {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--blanc);
+  border-radius: var(--rayon);
+  overflow: hidden;
+}
+.programme th {
+  background: var(--couleur-principale);
+  color: var(--blanc);
+  text-align: left;
+  padding: 14px;
+}
+.programme td {
+  padding: 14px;
+  border-bottom: 1px solid #E5E7EB;
+}
+.programme td:first-child {
+  font-weight: bold;
+  color: var(--couleur-accent);
+  white-space: nowrap;
+}
 
 /* ===== FOR-3 : Stands (Zahoua) ===== */
 
